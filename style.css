@@ -74,10 +74,10 @@ figcaption{margin-top:14px;font-size:.88em}
 .contact h2{max-width:15ch;font-size:clamp(46px,6.2vw,150px)}
 .cols{display:grid;grid-template-columns:1.5fr 1fr auto;margin-top:auto;gap:24px clamp(32px,6vw,160px);padding-top:clamp(20px,1.8vw,36px);border-top:1px solid #ffffff40;font-size:clamp(17px,1.05vw,27px)}
 .cols p:first-child{max-width:34ch}.contact h2{margin-bottom:clamp(56px,5vw,120px)}
-address{font-style:normal;display:grid;gap:clamp(10px,.8vw,20px);align-content:start}
+address{position:relative;font-style:normal;display:grid;gap:clamp(10px,.8vw,20px);align-content:start}
 address a{display:flex;align-items:center;gap:.55em;font:500 clamp(25px,2vw,50px)/1.2 var(--display);letter-spacing:0;text-decoration:none;transition:color .2s}
 address a{width:fit-content;cursor:pointer}address a span{padding-bottom:.08em;background:linear-gradient(var(--accent),var(--accent)) 0 100%/100% 2px no-repeat}
-address a:hover{color:var(--accent)}address a:hover svg{transform:scale(1.12)}address a:active{opacity:.7}.copied{min-height:1.5em;color:var(--accent);font-size:.9em}address svg{transition:transform .2s;flex:none;width:1.15em;height:1.15em;fill:none;stroke:var(--accent);stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+address a:hover{color:var(--accent)}address a:hover svg{transform:scale(1.12)}address a:active{opacity:.7}.copied{position:absolute;top:calc(100% + .5em);right:0;white-space:nowrap;color:var(--accent);font-size:.9em}address svg{transition:transform .2s;flex:none;width:1.15em;height:1.15em;fill:none;stroke:var(--accent);stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
 footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 40px;padding:28px 0;color:var(--muted);font-size:.88em}
 /* плеер */
 dialog{margin:auto;padding:0;border:0;background:none;color:var(--text);max-width:96vw;max-height:96dvh;overflow:visible}dialog::backdrop{background:#000000f0}
@@ -90,5 +90,5 @@ dialog video{max-height:86dvh;max-width:94vw;background:#000}
   .making,.cols{grid-template-columns:1fr}.how{order:-1}.stage{width:min(100%,430px);margin:0 auto}figcaption{text-align:center}
   .worlds{grid-template-columns:1fr}.worlds .full img{aspect-ratio:16/10}.sheets{grid-template-columns:1fr}
 }
-@media(max-width:560px){.top nav a:not(:last-child){display:none}.contact-in{min-height:0}address{order:-1;margin-bottom:12px}address a{min-height:44px}.top{padding-block:8px}.hero .hold{top:62px}.giant{font-size:21.4vw}}
+@media(max-width:560px){.top nav a:not(:last-child){display:none}.contact-in{min-height:0}address{order:-1;margin-bottom:26px}.copied{right:auto;left:0}address a{min-height:44px}.top{padding-block:8px}.hero .hold{top:62px}.giant{font-size:21.4vw}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
