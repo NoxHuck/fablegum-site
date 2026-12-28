@@ -75,7 +75,7 @@ hv.addEventListener("seeked", names);
 
 // плеер
 const dlg = $("player"), film = dlg.querySelector("video");
-const resume = [], ORDER = CARDS.map((b) => b.dataset.film), next = $("next"), PAGE = document.title;
+const resume = [], ORDER = ["every-time", "shaggy-vs-death", "nine-lives", "ashen-throne", "black-ledger", "heroes-x-disciples", "piglet-matrix", "pooh-wick", "piglet-speaks", "sir-reginald", "santa-busted", "young-santa"], next = $("next"), PAGE = document.title;
 let now;
 // у каждого фильма свой адрес /имя/: в плеере он встаёт в адресную строку, «назад» закрывает плеер
 function play(file, remember = true) {
