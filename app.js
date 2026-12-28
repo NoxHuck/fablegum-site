@@ -179,9 +179,10 @@ if (calm) {
   vid.readyState >= 1 ? still() : vid.addEventListener("loadedmetadata", still, { once: true });
 }
 
-// шапка темнеет, когда ушли с первого экрана
 const bar = $("bar");
-new IntersectionObserver(([e]) => bar.classList.toggle("solid", !e.isIntersecting), { rootMargin: "-90px 0px 0px" }).observe($("top"));
+// шапка темнеет чуть раньше, чем под неё заходит огромное название: белое не ложится на белое
+const giant = document.querySelector(".giant"), shadeBar = () => bar.classList.toggle("solid", giant.getBoundingClientRect().top < 170);
+addEventListener("scroll", shadeBar, { passive: true }); addEventListener("resize", shadeBar); shadeBar();
 
 // меню на телефоне
 const menu = $("menu");
