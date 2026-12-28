@@ -104,3 +104,12 @@ if (calm) {
 // шапка темнеет, когда ушли с первого экрана
 const bar = $("bar");
 new IntersectionObserver(([e]) => bar.classList.toggle("solid", !e.isIntersecting), { rootMargin: "-90px 0px 0px" }).observe($("top"));
+
+// почта: открывается письмо, а адрес заодно копируется, если на компьютере нет почтовой программы
+$("mail").addEventListener("click", async () => {
+  try {
+    await navigator.clipboard.writeText("sergiuskuzmin@gmail.com");
+    $("copied").textContent = "Email address copied";
+    setTimeout(() => { $("copied").textContent = ""; }, 4000);
+  } catch { /* копирование запрещено браузером: письмо всё равно откроется */ }
+});

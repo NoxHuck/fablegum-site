@@ -18,7 +18,7 @@
 <link rel="preload" href="fonts/oswald.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=9">
+<link rel="stylesheet" href="style.css?v=11">
 </head>
 <body>
 <a class="skip" href="#films">Skip to films</a>
@@ -87,11 +87,14 @@
     <img src="media/ashen-gate.webp" alt="" loading="lazy">
     <div class="wrap contact-in">
       <h2>Let's make something people send to friends</h2>
-      <a class="mail" href="mailto:sergiuskuzmin@gmail.com?subject=Project%20for%20FableGum"><span>sergiuskuzmin</span><wbr><span>@gmail.com</span></a>
       <div class="cols">
         <p>Tell us what it is, where people will see it and when you need it.</p>
         <p>Reels and shorts<br>Trailers and teasers<br>Series<br>Characters for your brand</p>
-        <p><a href="https://www.instagram.com/fablegum/" rel="noopener">Instagram</a></p>
+        <address>
+          <a id="mail" href="mailto:sergiuskuzmin@gmail.com?subject=Project%20for%20FableGum"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="2"/><path d="M3 6.5l9 7 9-7"/></svg><span>sergiuskuzmin@gmail.com</span></a>
+          <a href="https://www.instagram.com/fablegum/" target="_blank" rel="noopener" aria-label="Instagram, fablegum, opens in a new tab"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.2" cy="6.8" r=".6"/></svg><span>@fablegum</span></a>
+          <p class="copied" id="copied" role="status"></p>
+        </address>
       </div>
     </div>
   </section>
@@ -101,6 +104,6 @@
 
 <dialog id="player" aria-label="Film player"><button type="button" id="close" aria-label="Close film">Close</button><video controls playsinline></video></dialog>
 <noscript><p class="noscript">Films play with JavaScript on. You can also watch them on <a href="https://www.instagram.com/fablegum/">Instagram</a>.</p></noscript>
-<script src="app.js?v=7" defer></script>
+<script src="app.js?v=8" defer></script>
 </body>
 </html>
