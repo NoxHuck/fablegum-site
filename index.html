@@ -18,7 +18,7 @@
 <link rel="preload" href="/fonts/oswald.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/style.css?v=20">
+<link rel="stylesheet" href="/style.css?v=24">
 </head>
 <body>
 <a class="skip" href="#films">Skip to films</a>
@@ -93,9 +93,23 @@
   <section class="block" id="worlds">
     <div class="wrap head"><h2>Worlds</h2><p class="story">Five thousand soldiers marched into the forbidden lands. Forty came back. Then the dead began to return, and a monster swore that one hunter should never have survived.</p></div>
     <div class="worlds">
-      <div class="full" id="ashen"><!--ashen--><a class="card" href="/ashen-throne/" data-film="ashen-throne" data-title="Ashen Throne"><img src="/media/ashen-world.webp?v=3" alt="" loading="lazy"><span class="txt"><span class="meta"><i></i>1:59<span>Original fantasy trailer</span></span><span class="title">Ashen Throne</span><span class="hook">Watch the trailer</span></span></a><!--/ashen--></div>
+      <div class="full" id="ashen"><!--ashen--><a class="card" href="/ashen-throne/" data-film="ashen-throne" data-title="Ashen Throne"><img src="/media/ashen-world.webp?v=3" alt="" loading="lazy"><span class="txt"><span class="meta"><i></i>1:59<span>Original fantasy trailer</span></span><span class="title"><img class="logo" src="/media/ashen-logo.webp" width="2256" height="248" alt="Ashen Throne"></span><span class="hook">Watch the trailer</span></span></a><!--/ashen--></div>
+      <div class="full wrap file">
+        <dl><div><dt>Format</dt><dd>Film or series</dd></div><div><dt>Tone</dt><dd>Dark epic fantasy, mystery, a hunt</dd></div><div><dt>Status</dt><dd>Trailer finished, story in development</dd></div></dl>
+        <ul class="who">
+        <li><img src="/media/ashen-hunter.webp" width="720" height="964" loading="lazy" alt="A bearded man with a scar over one eye"><b>The Hunter</b><span>Kills monsters for money.</span></li>
+        <li><img src="/media/ashen-stranger.webp" width="720" height="964" loading="lazy" alt="A woman with pointed ears and a long red braid"><b>The Stranger</b><span>Born in the forbidden lands.</span></li>
+        <li><img src="/media/ashen-monster.webp" width="720" height="964" loading="lazy" alt="A pale skeletal creature on long clawed arms"><b>The Monster</b><span>It knew his blood.</span></li>
+        <li><img src="/media/ashen-returned.webp" width="720" height="964" loading="lazy" alt="A grey-skinned man with white eyes"><b>The Returned</b><span>Died in there. Came home.</span></li>
+        <li><img src="/media/ashen-companion.webp" width="720" height="964" loading="lazy" alt="A small furry creature with huge ears"><b>The Companion</b><span>Has an opinion on everything.</span></li>
+        </ul>
+      </div>
       <figure><img src="/media/ashen-gate.webp" width="1376" height="768" loading="lazy" alt="A stone gate opening onto the ruins of a city"></figure>
       <figure><img src="/media/ashen-temple.webp" width="1376" height="768" loading="lazy" alt="Daylight falling into an overgrown temple"></figure>
+    </div>
+    <div class="wrap others">
+      <a href="/black-ledger/" data-open="black-ledger"><img src="/media/world-ledger.webp" width="600" height="800" loading="lazy" alt="A young man in a flooded neon alley holding a glowing book"><span><b>The Black Ledger</b><span>Anime mini-series. Trailer finished, story in development.</span><i class="go">Watch the trailer</i></span></a>
+      <a href="/sir-reginald/" data-open="sir-reginald"><img src="/media/world-reginald.webp" width="600" height="800" loading="lazy" alt="A raccoon in a velvet vest eating pie next to a camper van"><span><b>Sir Reginald</b><span>Comedy series about a raccoon with manners and two people without a pie. In production.</span><i class="go">Watch the first film</i></span></a>
     </div>
   </section>
 
@@ -109,6 +123,7 @@
         <address>
           <a id="mail" href="mailto:sergiuskuzmin@gmail.com?subject=Project%20for%20FableGum&amp;body=What%20do%20you%20want%20to%20make%3F%0D%0A%0D%0A%0D%0AWhere%20will%20people%20see%20it%3F%0D%0A%0D%0A%0D%0AWhen%20do%20you%20need%20it%3F%0D%0A%0D%0A%0D%0ABudget%20range%2C%20if%20you%20have%20one%3A%0D%0A"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="2"/><path d="M3 6.5l9 7 9-7"/></svg><span>Email</span></a>
           <a href="https://www.instagram.com/fablegum/" target="_blank" rel="noopener" aria-label="Instagram, opens in a new tab"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.2" cy="6.8" r=".6"/></svg><span>Instagram</span></a>
+          <a href="https://www.youtube.com/@fablegumstudio" target="_blank" rel="noopener" aria-label="YouTube, opens in a new tab"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5.5" width="19" height="13" rx="3.5"/><path d="M10.2 9.2v5.6l4.8-2.8z"/></svg><span>YouTube</span></a>
           <p class="copied" id="copied" role="status"></p>
         </address>
       </div>
@@ -125,6 +140,6 @@
   </div>
 </dialog>
 
-<script src="/app.js?v=16" defer></script>
+<script src="/app.js?v=17" defer></script>
 </body>
 </html>

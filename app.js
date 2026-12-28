@@ -31,6 +31,13 @@ for (const b of CARDS) {
   }
 }
 
+// другие миры открывают тот же плеер
+document.querySelectorAll("a[data-open]").forEach((a) => a.addEventListener("click", (e) => {
+  if (e.ctrlKey || e.metaKey || e.shiftKey) return;
+  e.preventDefault();
+  play(a.dataset.open);
+}));
+
 // на телефоне наведения нет: превью играет, когда карточка в середине экрана
 if (!hover && !calm && !navigator.connection?.saveData) {
   const mid = new IntersectionObserver((list) => list.forEach((e) => e.target.preview(e.isIntersecting)), { rootMargin: "-42% 0px -42% 0px" });
