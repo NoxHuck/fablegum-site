@@ -111,7 +111,7 @@ figcaption{margin-top:14px}
 address{position:relative;font-style:normal;display:grid;gap:clamp(10px,.8vw,20px);align-content:start}
 address a{display:flex;align-items:center;gap:.55em;font:500 clamp(19px,1.05vw,28px)/1.2 var(--display);text-transform:uppercase;letter-spacing:.01em;text-decoration:none;transition:color .2s}
 address a{width:fit-content;cursor:pointer}address a span{padding-bottom:.08em;background:linear-gradient(var(--accent),var(--accent)) 0 100%/100% 2px no-repeat}
-address a:hover{color:var(--accent)}address a:hover svg{transform:scale(1.12)}address a:active{opacity:.7}.copied{position:absolute;top:calc(100% + .5em);right:0;white-space:nowrap;color:var(--accent);font-size:.9em}address svg{transition:transform .2s;flex:none;width:1.15em;height:1.15em;fill:none;stroke:var(--accent);stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+address a:hover{color:var(--accent)}address a:hover svg{transform:scale(1.12)}address a:active{opacity:.7}.addr{margin:-.3em 0 .5em;color:#cfcac3;font-size:18px;user-select:all}.copied{position:absolute;top:calc(100% + .5em);right:0;white-space:nowrap;color:var(--accent);font-size:.9em}address svg{transition:transform .2s;flex:none;width:1.15em;height:1.15em;fill:none;stroke:var(--accent);stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
 footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 40px;padding:28px 0;color:var(--muted);font-size:.94em}
 /* плеер */
 dialog{margin:auto;padding:0;border:0;background:none;color:var(--text);max-width:96vw;max-height:96dvh;overflow:visible}dialog::backdrop{background:#000000f0}
