@@ -87,7 +87,7 @@ document.querySelectorAll("video[data-auto]").forEach((v) => seen.observe(v));
 // пауза для видео, которые крутятся сами
 document.querySelectorAll("button[data-pause]").forEach((b) => {
   const v = $(b.dataset.pause);
-  const label = () => { b.textContent = v.paused ? "Play" : "Pause"; };
+  const label = () => b.classList.toggle("paused", v.paused);
   b.addEventListener("pointerdown", (e) => e.stopPropagation());
   b.addEventListener("click", () => {
     if (v.paused) { delete v.dataset.held; v.play().catch(() => {}); } else { v.dataset.held = "1"; v.pause(); }

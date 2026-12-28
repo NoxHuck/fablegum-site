@@ -18,25 +18,25 @@
 <link rel="preload" href="fonts/oswald.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=6">
+<link rel="stylesheet" href="style.css?v=9">
 </head>
 <body>
 <a class="skip" href="#films">Skip to films</a>
 <header class="top" id="bar">
   <a class="brand" href="#top">FABLEGUM</a>
-  <nav aria-label="Main"><a href="#films">Films</a><a href="#worlds">Worlds</a><a href="#making">Process</a><a class="btn small" href="#contact">Contact</a></nav>
+  <nav aria-label="Main"><a href="#films">Films</a><a href="#worlds">Worlds</a><a href="#making">Process</a><a href="#contact">Contact</a></nav>
 </header>
 
 <main>
   <section class="hero" id="top">
     <video class="hero-bg" id="hero-video" poster="media/hero.webp" src="media/hero.mp4" muted loop playsinline preload="metadata" data-auto aria-label="Three FableGum films playing side by side"></video>
     <div class="shade"></div>
-    <button type="button" class="hold" data-pause="hero-video" aria-label="Pause or play the background films">Pause</button>
+    <button type="button" class="hold" data-pause="hero-video" aria-label="Pause or play the background films"></button>
     <div class="wrap hero-in">
       <h1 class="giant">FableGum</h1>
       <div class="hero-row">
         <div><p class="role">Characters you know. Stories you don't.</p><p class="muted">An AI film studio making comedy, animation, trailers and original series.</p></div>
-        <div class="cta"><a class="btn" href="#films">Watch films</a><a class="btn ghost" href="#contact">Work with us</a></div>
+        <div class="cta"><a class="go" href="#films">Watch films</a><a class="go" href="#contact">Work with us</a></div>
       </div>
     </div>
   </section>
@@ -65,7 +65,7 @@
         <span class="tag left">3D layout</span><span class="tag right">Finished shot</span>
         <span class="handle" id="handle" aria-hidden="true"></span>
         <input id="split" type="range" min="0" max="100" value="50" aria-label="Compare the 3D layout with the finished shot">
-        <button type="button" class="hold" data-pause="stage-video" aria-label="Pause or play the comparison video">Pause</button>
+        <button type="button" class="hold" data-pause="stage-video" aria-label="Pause or play the comparison video"></button>
       </div>
       <figcaption class="muted">Drag the line. The Piglet Matrix, rooftop scene.</figcaption>
     </figure>
@@ -87,10 +87,11 @@
     <img src="media/ashen-gate.webp" alt="" loading="lazy">
     <div class="wrap contact-in">
       <h2>Let's make something people send to friends</h2>
-      <div>
-        <p>Reels and shorts, trailers, series, characters for your brand. Tell us what it is, where it will be shown and when you need it.</p>
-        <a class="mail" href="mailto:sergiuskuzmin@gmail.com?subject=Project%20for%20FableGum">sergiuskuzmin@gmail.com</a>
-        <p><a href="https://www.instagram.com/fablegum/" rel="noopener">Instagram @fablegum</a></p>
+      <a class="mail" href="mailto:sergiuskuzmin@gmail.com?subject=Project%20for%20FableGum"><span>sergiuskuzmin</span><wbr><span>@gmail.com</span></a>
+      <div class="cols">
+        <p>Tell us what it is, where people will see it and when you need it.</p>
+        <p>Reels and shorts<br>Trailers and teasers<br>Series<br>Characters for your brand</p>
+        <p><a href="https://www.instagram.com/fablegum/" rel="noopener">Instagram</a></p>
       </div>
     </div>
   </section>
@@ -100,6 +101,6 @@
 
 <dialog id="player" aria-label="Film player"><button type="button" id="close" aria-label="Close film">Close</button><video controls playsinline></video></dialog>
 <noscript><p class="noscript">Films play with JavaScript on. You can also watch them on <a href="https://www.instagram.com/fablegum/">Instagram</a>.</p></noscript>
-<script src="app.js?v=6" defer></script>
+<script src="app.js?v=7" defer></script>
 </body>
 </html>
