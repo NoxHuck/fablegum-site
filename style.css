@@ -1,4 +1,5 @@
-@font-face{font-family:Oswald;src:url(fonts/oswald.ttf) format("truetype");font-weight:200 700;font-display:swap}
+@font-face{font-family:Oswald;src:url(fonts/oswald.woff2) format("woff2");font-weight:200 700;font-display:swap}
+@font-face{font-family:Onest;src:url(fonts/onest.woff2) format("woff2");font-weight:400 600;font-display:swap}
 :root{--bg:#0b0b0d;--text:#ecebe8;--muted:#b8b4ad;--line:#ffffff1f;--accent:#e8a87c;--display:Oswald,"Arial Narrow",sans-serif;--gap:6px;--bar:clamp(96px,6.4vw,170px);--pad:clamp(20px,3vw,72px)}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;scroll-padding-top:var(--bar)}
