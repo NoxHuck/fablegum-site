@@ -16,11 +16,11 @@ const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
 const hover = matchMedia("(hover: hover)").matches;
 const $ = (id) => document.getElementById(id);
 
-function card([file, title, hook]) {
+function card([file, title, hook, poster = file]) {
   const b = document.createElement("button");
   b.type = "button";
   b.className = "card";
-  b.innerHTML = `<img src="media/${file}.webp" alt="" loading="lazy"><span class="txt"><span class="title">${title}</span><span class="hook">${hook}</span></span>`;
+  b.innerHTML = `<img src="media/${poster}.webp" alt="" loading="lazy"><span class="txt"><span class="title">${title}</span><span class="hook">${hook}</span></span>`;
   b.setAttribute("aria-label", `Play ${title}`);
   b.addEventListener("click", () => play(file, title));
   if (hover && !calm) {
@@ -38,6 +38,7 @@ function card([file, title, hook]) {
   return b;
 }
 $("wall").append(...FILMS.map(card));
+$("ashen").append(card(["ashen-throne", "Ashen Throne", "Watch the trailer", "ashen-world"]));
 
 // плеер
 const dlg = $("player"), film = dlg.querySelector("video");

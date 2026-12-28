@@ -35,20 +35,20 @@ h2{font-size:clamp(46px,6.6vw,168px);line-height:.98;letter-spacing:-.012em}
 /* фильмы: два крупных, потом по четыре */
 .wall{display:grid;grid-template-columns:repeat(4,1fr);gap:var(--gap)}
 .card{position:relative;aspect-ratio:9/15;border:0;overflow:hidden;background:#141417;color:var(--text);text-align:left;font:inherit;cursor:pointer}
-.card:nth-child(-n+2){grid-column:span 2;aspect-ratio:1/1.08}
-.card:last-child{grid-column:1/-1;aspect-ratio:2.2/1}.card:last-child .title{font-size:clamp(32px,5.2vw,96px)}
+.wall .card:nth-child(-n+2){grid-column:span 2;aspect-ratio:1/1.08}
+.wall .card:last-child{grid-column:1/-1;aspect-ratio:2.2/1}.wall .card:last-child .title{font-size:clamp(32px,5.2vw,96px)}
 .card img,.card video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 34%;transition:opacity .3s}
 .card video{opacity:0}.card.on video{opacity:1}
 .card:after{content:"";position:absolute;inset:50% 0 0;background:linear-gradient(transparent,#000000d9)}
 .txt{position:absolute;z-index:1;left:clamp(14px,1.6vw,30px);right:14px;bottom:clamp(14px,1.5vw,28px)}
 .title{display:block;font-size:clamp(25px,2.7vw,48px);line-height:1.02;transition:color .2s}
-.card:nth-child(-n+2) .title{font-size:clamp(32px,5.2vw,96px)}
+.wall .card:nth-child(-n+2) .title{font-size:clamp(32px,5.2vw,96px)}
 .hook{display:block;margin-top:6px;color:#d2cfc9;font-size:clamp(14px,1.05vw,18px)}
 .card:hover .title{color:var(--accent)}.card:focus-visible{outline-offset:-4px}
 .more{margin-top:28px;font-size:19px}
 /* миры */
 .worlds{display:grid;grid-template-columns:1fr 1fr;gap:var(--gap)}
-.worlds img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}.worlds .full{grid-column:1/-1}.worlds .full img{aspect-ratio:21/9}
+.worlds img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}.worlds .full{grid-column:1/-1}.worlds .card{display:block;width:100%;aspect-ratio:21/9}.worlds .card img{aspect-ratio:auto;height:100%;object-position:50% 50%}.worlds .card .title{font-size:clamp(36px,6.2vw,150px)}.worlds .card .txt{left:var(--pad);bottom:clamp(18px,2.6vw,60px)}
 /* процесс */
 .making{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(32px,6vw,120px);align-items:center}
 .stage{position:relative;aspect-ratio:9/16;overflow:hidden;background:#141417;cursor:ew-resize;touch-action:pan-y;user-select:none;width:min(38vw,calc(86vh*.5625))}
@@ -86,9 +86,9 @@ dialog video{max-height:86dvh;max-width:94vw;background:#000}
 .noscript{padding:24px}
 @media(max-width:900px){
   .hero-bg{object-position:50% 50%}
-  .wall{grid-template-columns:1fr 1fr}.card:nth-child(-n+2){aspect-ratio:1/1.15}.card:last-child{aspect-ratio:1/1.05}
+  .wall{grid-template-columns:1fr 1fr}.wall .card:nth-child(-n+2){aspect-ratio:1/1.15}.wall .card:last-child{aspect-ratio:1/1.05}
   .making,.cols{grid-template-columns:1fr}.how{order:-1}.stage{width:min(100%,430px);margin:0 auto}figcaption{text-align:center}
-  .worlds{grid-template-columns:1fr}.worlds .full img{aspect-ratio:16/10}.sheets{grid-template-columns:1fr}
+  .worlds{grid-template-columns:1fr}.worlds .card{aspect-ratio:1/1}.sheets{grid-template-columns:1fr}
 }
 @media(max-width:560px){.top nav a:not(:last-child){display:none}.contact-in{min-height:0}address{order:-1;margin-bottom:26px}.copied{right:auto;left:0}address a{min-height:44px}.top{padding-block:8px}.hero .hold{top:62px}.giant{font-size:21.4vw}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
