@@ -1,5 +1,5 @@
 // Список фильмов и карточки лежат в index.html, их пишет _build/pages.py
-const V = "?v=3"; // поднять, когда меняются постеры или превью, иначе браузер покажет старые
+const V = "?v=4"; // поднять, когда меняются постеры или превью, иначе браузер покажет старые
 const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
 const hover = matchMedia("(hover: hover)").matches;
 const $ = (id) => document.getElementById(id);
