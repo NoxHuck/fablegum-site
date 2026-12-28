@@ -36,7 +36,7 @@ h2{font-size:clamp(46px,6.6vw,168px);line-height:.98;letter-spacing:-.012em}
 /* узкий экран: видна почти только средняя полоса, крайние не нажимаются */
 @media(max-aspect-ratio:5/4){.picks button:nth-child(odd){visibility:hidden}}
 @media(hover:none){.picks span{opacity:1;translate:-50% 0;font-size:22px}}
-.giant{font-size:clamp(84px,min(17.5vw,36svh),360px);line-height:.92;letter-spacing:-.02em;margin-left:-.03em;text-wrap:nowrap}
+.giant{font-size:clamp(84px,min(13vw,27svh),270px);line-height:.92;letter-spacing:-.02em;margin-left:-.03em;text-wrap:nowrap}
 .hero-row{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:24px 40px;margin-top:clamp(12px,1.4vw,24px)}
 .role{font-size:clamp(21px,1.7vw,44px);font-weight:500;line-height:1.3;margin-bottom:4px}
 .hero .muted{color:#c9c6c0}.cta{pointer-events:auto;display:flex;gap:clamp(24px,3vw,56px)}
